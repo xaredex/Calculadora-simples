@@ -18,7 +18,10 @@ elif operacao == "*":
     resultado = numero_1 * numero_2
     print('O resultado é: ', resultado)
 elif operacao == "/":
-    resultado = numero_1 / numero_2
-    print('O resultado é: ', resultado)
+    if numero_2 != 0: # divisão por zero não pode
+        resultado = numero_1 / numero_2
+        print('O resultado é: ', resultado)
+    else:
+        print('divisão por zero não é permitida!')
 else:
     print('Operação invalida!')
