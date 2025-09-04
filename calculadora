@@ -1,0 +1,24 @@
+# Calculadora Simples
+# Peça dois números e a operação desejada (+, -, *, /).
+# Use if/elif/else para realizar a operação escolhida e mostrar o resultado.
+
+numero_1 = float(input('Digite um numero: '))
+numero_2 = float(input('Digite outro numero: '))
+
+operacao = input("Digite a operação desejada (+, -, *, /): ")
+
+
+if operacao == "+":
+    resultado = numero_1 + numero_2
+    print('O resultado é: ', resultado)
+elif operacao == "-":
+    resultado = numero_1 - numero_2
+    print('O resultado é: ', resultado)
+elif operacao == "*":
+    resultado = numero_1 * numero_2
+    print('O resultado é: ', resultado)
+elif operacao == "/":
+    resultado = numero_1 / numero_2
+    print('O resultado é: ', resultado)
+else:
+    print('Operação invalida!')
